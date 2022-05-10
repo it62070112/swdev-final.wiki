@@ -31,3 +31,16 @@
 ----b. Response time ในช่วงต่าง ๆ ของแต่ละ page/api ว่าเป็นอย่างไร <br>
 ----c. โดย metric อยู่ในรูปแบบของ prometheus และแสดง graph ใน grafana <br>
 ----d. การ build/deploy/run ของทั้ง prometheus และ grafana ให้อยู่ในไฟล์ docker-compose ทั้ง build และ deploy <br>
+
+ข้อสอบ Final <br>
+ <br>
+โจทย์ที่ 1 การจองวัคซีนเข็มที่ 4 ผ่าน Mobile operator <br>
+ <br>
+[1] AIS https://www.ais.th/vaccinesforthais/ <br>
+[2] TRUE https://vaccine.trueid.net/ <br>
+[3] DTAC https://app.dtac.co.th/vaccine/index.html <br>
+ <br>
+โจทย์ที่ 2 ระบบรับสมัครนักศึกษา <br>
+[4] https://new.reg.kmitl.ac.th/admission/#/undergraduate/explore <br>
+[5] https://new.reg.kmitl.ac.th/admission/#/master/explore <br>
+[6] https://new.reg.kmitl.ac.th/admission/#/phd/explore <br>
