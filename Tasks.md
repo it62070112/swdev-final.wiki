@@ -1,0 +1,33 @@
+สิ่งที่ต้องทำประกอบไปด้วย <br>
+1. Link ของ GitHub repository สำหรับ code, configuration และเอกสารต่าง ๆ <br>
+----a. สำหรับ private repository ให้ทำการ invite user=up1 เข้าไปใน repository ด้วย <br>
+2. ทำการออกแบบและวางแผนการทำงานจากโจทย์ อย่างละเอียด โดยเลือก feature/flow ที่จะทำมาด้วยอย่างน้อย 1 feature/flow เพื่อใช้ในการพัฒนาต่อไป <br>
+----a. เขียนในรูปแบบ Markdown เขียนในไฟล์หรือใน Wiki ก็ได้ <br>
+----b. รูปแบบไม่ได้กำหนด เน้นอธิบายให้เข้าใจและรู้เรื่อง ว่าทำการวางแผนและออกแบบอย่างไร <br>
+----c. แนะนำให้อธิบายด้วยภาพและคำบรรยายควบคู่กัน เพื่อช่วยให้เข้าใจได้ง่ายขึ้น ว่ากำลังวางแผน ออกแบบ และคิดอะไร <br>
+----d. อธิบายการวางแผนและแตก task งานต่าง ๆ ใน project management tool ที่เลือกใช้ <br>
+----e. การออกแบบเรื่องของ acceptance test และเรื่องของการทดสอบในแต่ละ level <br>
+3. Code ของ feature ที่ทำอย่างน้อย 1 flow ประกอบไปด้วย <br>
+----a. Frontend <br>
+----b. Backend <br>
+----c. Database <br>
+----d. Dockerfile ของแต่ละส่วนการทำงาน <br>
+----e. Docker-compose file ของระบบงาน แยกเป็น build กับ deploy <br>
+--------e1. Build => docker-compose-build.yml <br>
+--------e2. Deploy => docker-compose-deploy.yml <br>
+----f. Jenkinsfile สำหรับการ build, test, deploy ของระบบงานทั้งหมด <br>
+--------f1. ขั้นตอนประกอบไปด้วย <br>
+------------f1.1. Pull code <br>
+------------f1.2. Unit testing <br>
+------------f1.3. Component testing <br>
+------------f1.4. Packaging <br>
+------------f1.5. Deploy to target server <br>
+------------f1.6. API/UI testing <br>
+--------f2. โดยการ deploy ให้ทั้ง front/back/database และอื่น ๆ อยู่บนเครื่องเดียวกัน ไม่ต้องแยก <br>
+----g. มี Readme file ในรูปแบบ markdown เพื่ออธิบายการออกแบบ วางแผน การ deploy ต่าง ๆ หรือเขียนใน WIKI ก็ได้เช่นกัน <br>
+----h. เรื่องของ commit message ก็สำคัญ แนะนำให้เขียน commit message ที่ชัดเจน ระบุถึงสิ่งที่กำลังลงมือทำ จากการวางแผนและออกแบบข้างต้น <br>
+4. ในฝั่งของ Frontend หรือ Backend ให้เก็บค่าและแสดง metric ต่าง ๆ ของ feature ที่ทำในข้อที่ 2 และ 3 ดังนี้ <br>
+----a. จำนวนครั้งการใช้งานของแต่ละ page/api ทั้ง success และ failure  <br>
+----b. Response time ในช่วงต่าง ๆ ของแต่ละ page/api ว่าเป็นอย่างไร <br>
+----c. โดย metric อยู่ในรูปแบบของ prometheus และแสดง graph ใน grafana <br>
+----d. การ build/deploy/run ของทั้ง prometheus และ grafana ให้อยู่ในไฟล์ docker-compose ทั้ง build และ deploy <br>
