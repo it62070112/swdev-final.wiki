@@ -44,3 +44,4 @@
 [4] https://new.reg.kmitl.ac.th/admission/#/undergraduate/explore <br>
 [5] https://new.reg.kmitl.ac.th/admission/#/master/explore <br>
 [6] https://new.reg.kmitl.ac.th/admission/#/phd/explore <br>
+[form สำหรับการส่ง](https://docs.google.com/forms/d/e/1FAIpQLSc2WryVcrkIha5QhUUfuVU0pFDsZMNRX_x13EyBPm1wQmNRww/viewform)
