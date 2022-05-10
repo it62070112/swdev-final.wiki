@@ -1,10 +1,7 @@
 # Feature หลัก:
 - การยืนยันตัวตน (ผ่านทาง OTP)
 
-<p><a href="trello.com"><img
-    src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/trello.png?raw=true"
-    height="200"
-/></a></p>
+![otp-management-board](https://raw.githubusercontent.com/it62070112/swdev-final/main/images/0.png)
 
 > Trello
 
