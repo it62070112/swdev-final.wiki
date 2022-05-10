@@ -31,6 +31,12 @@
 ----b. Response time ในช่วงต่าง ๆ ของแต่ละ page/api ว่าเป็นอย่างไร <br>
 ----c. โดย metric อยู่ในรูปแบบของ prometheus และแสดง graph ใน grafana <br>
 ----d. การ build/deploy/run ของทั้ง prometheus และ grafana ให้อยู่ในไฟล์ docker-compose ทั้ง build และ deploy <br>
+5. ในการ run ต่าง ๆ ต้องเขียนอธิบายใน readme file หรือ wiki อย่างละเอียด ซึ่งจะทำการ run ตามที่ได้เขียนมา ซึ่งจะตรวจผลตามนั้น เช่น <br>
+----a. ขั้นตอนการ build และ deploy <br>
+----b. ข้อตอนการทดสอบหรือเข้าใช้งาน ผ่าน url อะไร อย่างไร <br>
+--------b1. เช่นถ้าทดสอบผ่าน API ควรที่จะมี url หรือ postman collection มาให้ เพื่อช่วยการทดสอบง่ายยิ่งขึ้น <br>
+6. ในทุก ๆ ข้อจะมีคะแนนเท่ากัน <br>
+
 
 ข้อสอบ Final <br>
  <br>
