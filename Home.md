@@ -34,6 +34,9 @@
 2. หน้าแสดงช่องให้กรอกรหัส OTP เป็นหน้าที่ผู้ใช้จะทำการกรอกรหัส OTP เพื่อเป็นการยืนยันตัวตนและเข้าสู่ระบบ
 
 ## Acceptance Test
+
+![otp-acceptance-test](https://raw.githubusercontent.com/it62070112/swdev-final/main/images/3.png)
+
 ## Technical
 **frontend**
 
