@@ -1,12 +1,26 @@
-Feature หลัก:
+# Feature หลัก:
 - 1. การยืนยันตัวตน (ผ่านทาง OTP)
-- 2. form fill-out
+- 2. การกรอกข้อมูลต่าง ๆ เพื่อจองการฉีดวัคซีน
 - 3. consentient verification
 
-<p><a href="https://trello.com">
-    <img
-        src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/trello.png?raw=true"
-        height="200"
-    />
-</a></p>
->Trello
+<p><a href="trello.com"><img
+    src="https://github.com/Po-Pon/SW-Development-Tool-And-Environments-Group1/blob/main/Tasks/Task2/trello.png?raw=true"
+    height="200"
+/></a></p>
+
+> Trello
+
+# การยืนยันตัวตน (ผ่านทาง OTP)
+## User Flow
+## UI Flow
+## Acceptance Test
+## Technical
+**frontend**
+
+content
+
+**backend**
+
+content
+
+## flowchart
